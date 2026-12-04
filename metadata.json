@@ -1,0 +1,6 @@
+{
+  "name": "Genshin Impact Wish Simulator",
+  "description": "1:1 desktop 16:9 local Genshin Impact Wish Simulator with exact pity, Capturing Radiance, Epitomized Path, Paimon's Bargains, Wish History, and Shift+D Director Panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
